@@ -1,0 +1,2 @@
+{"purpose": "Newsletter signup",
+ "fields": [{"name": "email"}, {"name": "firstName"}, {"name": "aadhaar_number"}, {"name": "city"}]}

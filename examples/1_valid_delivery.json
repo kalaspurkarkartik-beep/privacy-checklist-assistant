@@ -1,0 +1,2 @@
+{"purpose": "Food delivery order",
+ "fields": [{"name": "full_name"}, {"name": "delivery_address"}, {"name": "phone"}, {"name": "date_of_birth"}, {"name": "gender"}, {"name": "quantity"}]}
